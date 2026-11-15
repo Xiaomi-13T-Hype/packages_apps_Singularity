@@ -216,8 +216,8 @@
 
             <intent
                 android:action="android.intent.action.MAIN"
-                android:targetPackage="io.chaldeaprjkt.gamespace"
-                android:targetClass="io.chaldeaprjkt.gamespace.settings.SettingsActivity" />
+                android:targetPackage="com.ireddragonicy.gamespace"
+                android:targetClass="com.ireddragonicy.gamespace.hub.GameHubActivity" />
         </Preference>
 
         <!-- Screen-on memory reclaim -->
