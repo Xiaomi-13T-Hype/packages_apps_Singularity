@@ -32,7 +32,7 @@ import org.lunaris.settings.utils.LunarisTheme
 class CutoutProgressColorPickerDialogFragment : DialogFragment() {
 
     private var initialColor: Color = Color(0xFF2196F3)
-    private var dialogTitle: String = "Choose color"
+    private var dialogTitle: String = "Выберите цвет"
     private var onColorSelected: ((Color) -> Unit)? = null
 
     override fun onCreate(savedInstanceState: Bundle?) {

@@ -141,7 +141,7 @@ fun ClockColorPickerDialog(
                     .width(340.dp)
             ) {
                 Text(
-                    text = title ?: "Clock Color",
+                    text = title ?: "Цвет часов",
                     style = MaterialTheme.typography.headlineSmall,
                     modifier = Modifier.padding(bottom = 12.dp)
                 )
@@ -172,9 +172,9 @@ fun ClockColorPickerDialog(
                             text = {
                                 Text(
                                     when (tab) {
-                                        ClockColorTab.PRESET -> "Preset"
-                                        ClockColorTab.WALLPAPER -> "Image"
-                                        ClockColorTab.CUSTOM -> "Custom"
+                                        ClockColorTab.PRESET -> "Готовые"
+                                        ClockColorTab.WALLPAPER -> "Изображение"
+                                        ClockColorTab.CUSTOM -> "Свой"
                                     },
                                     style = MaterialTheme.typography.labelMedium
                                 )
@@ -210,9 +210,9 @@ fun ClockColorPickerDialog(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.End
                 ) {
-                    TextButton(onClick = onDismiss) { Text("Cancel") }
+                    TextButton(onClick = onDismiss) { Text("Отмена") }
                     Spacer(Modifier.width(8.dp))
-                    Button(onClick = { onColorSelected(selectedColor) }) { Text("Apply") }
+                    Button(onClick = { onColorSelected(selectedColor) }) { Text("Применить") }
                 }
             }
         }
@@ -274,7 +274,7 @@ private fun WallpaperTab(
         ) {
             Icon(Icons.Default.Image, contentDescription = null, modifier = Modifier.size(18.dp))
             Spacer(Modifier.width(8.dp))
-            Text("Import from Gallery")
+            Text("Выбрать из галереи")
         }
         Spacer(Modifier.height(12.dp))
         Box(
@@ -301,13 +301,13 @@ private fun WallpaperTab(
                     verticalArrangement = Arrangement.spacedBy(12.dp)
                 ) {
                     Text(
-                        "Unable to load wallpaper",
+                        "Не удалось загрузить обои",
                         color = MaterialTheme.colorScheme.error
                     )
                     Button(onClick = onImportClick) {
                         Icon(Icons.Default.Image, contentDescription = null)
                         Spacer(Modifier.width(8.dp))
-                        Text("Import Image")
+                        Text("Выбрать изображение")
                     }
                 }
             }
@@ -315,7 +315,7 @@ private fun WallpaperTab(
         if (bitmap != null && !isLoading) {
             Spacer(Modifier.height(4.dp))
             Text(
-                "Tap the image to pick a color",
+                "Нажмите на изображение, чтобы выбрать цвет",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.padding(start = 4.dp)
@@ -429,7 +429,7 @@ private fun CustomTab(
                 label = { Text("HEX") },
                 placeholder = { Text("RRGGBB") },
                 supportingText = if (hexError) {
-                    { Text("Enter a valid 6-digit hex colour") }
+                    { Text("Введите корректный 6-значный HEX-цвет") }
                 } else null,
                 keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Ascii),
                 keyboardActions = KeyboardActions(onDone = { focusManager.clearFocus() }),

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Evolution X
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
+    <plurals name="ts_added_installed_count">
+        <item quantity="one">В список целей добавлено %d приложение</item>
+        <item quantity="few">В список целей добавлено %d приложения</item>
+        <item quantity="many">В список целей добавлено %d приложений</item>
+        <item quantity="other">В список целей добавлено %d приложения</item>
+    </plurals>
+</resources>

@@ -41,7 +41,7 @@ fun StylePickerDialog(
                     .width(320.dp)
             ) {
                 Text(
-                    text = "Theme Style",
+                    text = "Стиль темы",
                     style = MaterialTheme.typography.headlineSmall,
                     modifier = Modifier.padding(bottom = 16.dp)
                 )
@@ -97,7 +97,7 @@ fun StylePickerDialog(
                     onClick = onDismiss,
                     modifier = Modifier.align(Alignment.End)
                 ) {
-                    Text("Cancel")
+                    Text("Отмена")
                 }
             }
         }
@@ -139,7 +139,7 @@ fun ColorPickerDialog(
                     .width(320.dp)
             ) {
                 Text(
-                    text = "Choose Seed Color",
+                    text = "Выберите основной цвет",
                     style = MaterialTheme.typography.headlineSmall,
                     modifier = Modifier.padding(bottom = 16.dp)
                 )
@@ -178,11 +178,11 @@ fun ColorPickerDialog(
                             }
                         }
                     },
-                    label = { Text("HEX Color") },
+                    label = { Text("HEX-цвет") },
                     prefix = { Text("#") },
                     isError = hexError,
                     supportingText = if (hexError) {
-                        { Text("Invalid hex color") }
+                        { Text("Неверный HEX-цвет") }
                     } else null,
                     keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Text),
                     singleLine = true,
@@ -192,7 +192,7 @@ fun ColorPickerDialog(
                 Spacer(modifier = Modifier.height(16.dp))
 
                 Text(
-                    text = "Hue",
+                    text = "Оттенок",
                     style = MaterialTheme.typography.labelMedium,
                     modifier = Modifier.padding(bottom = 8.dp)
                 )
@@ -208,7 +208,7 @@ fun ColorPickerDialog(
                 Spacer(modifier = Modifier.height(16.dp))
 
                 Text(
-                    text = "Saturation",
+                    text = "Насыщенность",
                     style = MaterialTheme.typography.labelMedium,
                     modifier = Modifier.padding(bottom = 8.dp)
                 )
@@ -226,7 +226,7 @@ fun ColorPickerDialog(
                 Spacer(modifier = Modifier.height(16.dp))
 
                 Text(
-                    text = "Brightness",
+                    text = "Яркость",
                     style = MaterialTheme.typography.labelMedium,
                     modifier = Modifier.padding(bottom = 8.dp)
                 )
@@ -248,7 +248,7 @@ fun ColorPickerDialog(
                     horizontalArrangement = Arrangement.End
                 ) {
                     TextButton(onClick = onDismiss) {
-                        Text("Cancel")
+                        Text("Отмена")
                     }
                     Spacer(modifier = Modifier.width(8.dp))
                     Button(
@@ -259,7 +259,7 @@ fun ColorPickerDialog(
                         },
                         enabled = !hexError && hexInput.length == 6
                     ) {
-                        Text("Apply")
+                        Text("Применить")
                     }
                 }
             }

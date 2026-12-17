@@ -341,11 +341,11 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
                 setOnPreferenceChangeListener { _, newValue ->
                     val v = (newValue as? String)?.trim() ?: return@setOnPreferenceChangeListener false
                     if (v.isEmpty()) {
-                        toast(getString(R.string.pif_failed, "Value cannot be empty"))
+                        toast(getString(R.string.pif_failed, "Значение не может быть пустым"))
                         return@setOnPreferenceChangeListener false
                     }
                     if (key in intKeys && v.toIntOrNull() == null) {
-                        toast(getString(R.string.pif_failed, "Must be a valid integer"))
+                        toast(getString(R.string.pif_failed, "Должно быть целым числом"))
                         return@setOnPreferenceChangeListener false
                     }
                     if (key == "FINGERPRINT" && !PixelDeviceRepository.isValidFingerprint(v)) {
@@ -375,11 +375,11 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
                     setOnPreferenceChangeListener { _, newValue ->
                         val v = (newValue as? String)?.trim() ?: return@setOnPreferenceChangeListener false
                         if (v.isEmpty()) {
-                            toast(getString(R.string.pif_failed, "Value cannot be empty"))
+                            toast(getString(R.string.pif_failed, "Значение не может быть пустым"))
                             return@setOnPreferenceChangeListener false
                         }
                         if (key in intKeys && v.toIntOrNull() == null) {
-                            toast(getString(R.string.pif_failed, "Must be a valid integer"))
+                            toast(getString(R.string.pif_failed, "Должно быть целым числом"))
                             return@setOnPreferenceChangeListener false
                         }
                         updateConfigValue(key, v, manualEdit = true)

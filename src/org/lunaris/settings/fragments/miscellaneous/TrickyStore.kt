@@ -152,8 +152,8 @@ class TrickyStore : SettingsPreferenceFragment() {
                 val imported = withContext(Dispatchers.IO) {
                     runCatching {
                         val bytes = resolver.openInputStream(uri)?.use { it.readNBytes(196609) }
-                            ?: throw IllegalArgumentException("Cannot read keybox")
-                        require(bytes.isNotEmpty() && bytes.size <= 196608) { "Invalid keybox size" }
+                            ?: throw IllegalArgumentException("Не удалось прочитать keybox")
+                        require(bytes.isNotEmpty() && bytes.size <= 196608) { "Неверный размер keybox" }
                         ActivityManager.getService().setSpoofTrickyStoreKeyBox(
                             Base64.encodeToString(bytes, Base64.NO_WRAP))
                     }

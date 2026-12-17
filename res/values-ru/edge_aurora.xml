@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2024-2026 Lunaris AOSP -->
+<resources>
+    <string name="edge_aurora_title">Боковое сияние</string>
+    <string name="edge_aurora_enable">Использовать боковое сияние</string>
+    <string name="edge_aurora_summary">Каждое приложение светится своим цветом. Нажмите или удерживайте для быстрого просмотра.</string>
+    <string name="edge_aurora_instructions">Добавьте приложения или группы ниже. Используйте выбранное действие нажатия или удержания, чтобы открыть панель уведомлений сияния, развернуть уведомление для чтения и ответить, если приложение поддерживает это. При выбранном действии «Нажатие» удерживайте сияние, чтобы переместить его. Сияния также можно перемещать в предпросмотре настроек. Потяните панель внутрь или нажмите «Плавающее окно», чтобы создать перемещаемый пузырёк; перетащите его обратно на сияние, чтобы закрепить, или на «Очистить», чтобы закрыть уведомления. Боковое сияние может работать вместе с подсветкой краёв и автоматически приостанавливается при активном Игровом пространстве.</string>
+    <string name="edge_aurora_glows">Ваши сияния</string>
+    <string name="edge_aurora_add">Добавить сияние</string>
+    <string name="edge_aurora_add_app">Добавить приложение</string>
+    <string name="edge_aurora_add_group">Новая группа</string>
+    <string name="edge_aurora_group_summary">Назначить нескольким приложениям один цвет и одно место на краю экрана</string>
+    <string name="edge_aurora_new_group">Новая группа</string>
+    <string name="edge_aurora_search">Поиск приложений</string>
+    <string name="edge_aurora_loading">Загрузка приложений…</string>
+    <string name="edge_aurora_no_apps">Приложения не найдены</string>
+    <string name="edge_aurora_no_user_apps">Нет приложений для отображения. Включите «Показать системные приложения», чтобы увидеть все приложения.</string>
+    <plurals name="edge_aurora_picker_app_count">
+        <item quantity="one">%d приложение</item>
+        <item quantity="few">%d приложения</item>
+        <item quantity="many">%d приложений</item>
+        <item quantity="other">%d приложения</item>
+    </plurals>
+    <string name="edge_aurora_picker_selected">%1$s · выбрано: %2$d</string>
+    <string name="edge_aurora_unavailable_app">Недоступное приложение</string>
+    <string name="edge_aurora_save_failed">Не удалось сохранить выбор приложений. Попробуйте ещё раз.</string>
+    <string name="edge_aurora_limit">Невозможно сохранить больше настроек сияния. Удалите неиспользуемое сияние или группу и попробуйте снова.</string>
+    <string name="edge_aurora_interaction">Взаимодействие</string>
+    <string name="edge_aurora_auto_hide">Автоскрытие сияний</string>
+    <string name="edge_aurora_auto_hide_summary">Скрывать сияния после выбранной задержки. Уведомления останутся в шторке.</string>
+    <string name="edge_aurora_auto_hide_timeout">Скрывать через</string>
+    <string name="edge_aurora_popup_blur">Размытие всплывающей панели</string>
+    <string name="edge_aurora_popup_blur_summary">Использовать размытие за панелями уведомлений. Отключите для сплошного фона.</string>
+    <string name="edge_aurora_open_action">Открытие панели уведомлений</string>
+    <string-array name="edge_aurora_open_action_entries">
+        <item>Нажатие на сияние</item>
+        <item>Удержание сияния</item>
+    </string-array>
+    <string name="edge_aurora_auto_peek">Открывать при получении</string>
+    <string name="edge_aurora_auto_peek_summary">Автоматически показывать панель быстрого просмотра для новых уведомлений при разблокированном экране</string>
+    <string name="edge_aurora_peek_timeout">Сворачивать через</string>
+    <string name="edge_aurora_only_edge">Только на краю экрана</string>
+    <string name="edge_aurora_only_edge_summary">Заменять всплывающие уведомления для настроенных приложений, пока отображается Боковое сияние. Звуки уведомлений и шторка продолжат работать как обычно.</string>
+    <string name="edge_aurora_quiet">Не беспокоить при использовании</string>
+    <string name="edge_aurora_quiet_summary">Приостанавливать сияния, пока открыты выбранные приложения. Ожидающие уведомления появятся после выхода.</string>
+    <string name="edge_aurora_screen">Экран блокировки и выключенный экран</string>
+    <string name="edge_aurora_lock_screen">Сияние на экране блокировки</string>
+    <string name="edge_aurora_lock_screen_summary">Следовать настройкам видимости и конфиденциальности уведомлений на экране блокировки</string>
+    <string name="edge_aurora_wake">Сияние на активном экране</string>
+    <string name="edge_aurora_wake_summary">Кратко показывать сияния на затемнённом активном экране. Не включать экран, если датчик приближения закрыт.</string>
+    <string name="edge_aurora_brightness">Яркость на активном экране</string>
+    <string name="edge_aurora_timeout">Длительность на активном экране</string>
+    <string name="edge_aurora_clock">Показывать часы</string>
+    <string name="edge_aurora_profile_enabled">Включить это сияние</string>
+    <string name="edge_aurora_name">Название группы</string>
+    <string name="edge_aurora_members">Приложения в группе</string>
+    <string name="edge_aurora_drag_hint">Перетащите сияние на предпросмотре или нажмите на другой край. Пересекающиеся сияния делят пространство при одновременном свечении.</string>
+    <string name="edge_aurora_appearance">Внешний вид</string>
+    <string name="edge_aurora_edge">Край экрана</string>
+    <string name="edge_aurora_palette">Готовые цвета</string>
+    <string name="edge_aurora_color">Свой цвет</string>
+    <string name="edge_aurora_recent_colors">Недавние цвета</string>
+    <string name="edge_aurora_motion">Анимация</string>
+    <string name="edge_aurora_shape">Форма</string>
+    <string name="edge_aurora_position">Положение</string>
+    <string name="edge_aurora_length">Длина</string>
+    <string name="edge_aurora_thickness">Толщина</string>
+    <string name="edge_aurora_bloom">Свечение</string>
+    <string name="edge_aurora_try">Проверить на устройстве</string>
+    <string name="edge_aurora_try_summary">Показать это сияние на шесть секунд</string>
+    <string name="edge_aurora_notification_settings">Настройки уведомлений приложения</string>
+    <string name="edge_aurora_remove">Удалить сияние</string>
+    <string name="edge_aurora_preview_description">Интерактивный предпросмотр Бокового сияния</string>
+    <string name="edge_aurora_profile_summary">%1$s · %2$s · %3$s</string>
+    <string name="edge_aurora_on">Вкл.</string>
+    <string name="edge_aurora_off">Выкл.</string>
+    <string name="edge_aurora_members_count">Приложений: %1$d</string>
+    <string-array name="edge_aurora_edges">
+        <item>Слева</item>
+        <item>Справа</item>
+        <item>Сверху</item>
+        <item>Снизу</item>
+    </string-array>
+    <string-array name="edge_aurora_motions">
+        <item>Дыхание</item>
+        <item>Северное сияние</item>
+        <item>Комета</item>
+        <item>Пульс</item>
+        <item>Угли</item>
+        <item>Неон</item>
+        <item>Волна</item>
+    </string-array>
+    <string-array name="edge_aurora_motion_descriptions">
+        <item>Медленное, мягкое нарастание света</item>
+        <item>Соседние оттенки плавно перетекают друг в друга</item>
+        <item>Яркая точка движется вдоль края со световым шлейфом</item>
+        <item>Пульсация расходится от центра, как биение сердца</item>
+        <item>Тёплые искры мерцают вдоль полосы</item>
+        <item>Чёткая световая трубка с лёгким мерцанием</item>
+        <item>Мягкие полосы света перекатываются вдоль края</item>
+    </string-array>
+    <string-array name="edge_aurora_colors">
+        <item>Розовый</item>
+        <item>Коралловый</item>
+        <item>Золотой</item>
+        <item>Мятный</item>
+        <item>Бирюзовый</item>
+        <item>Синий</item>
+        <item>Фиолетовый</item>
+        <item>Лавандовый</item>
+        <item>Пурпурный</item>
+        <item>Белый</item>
+    </string-array>
+    <string-array name="edge_aurora_peek_time_entries">
+        <item>2 секунды</item>
+        <item>3 секунды</item>
+        <item>4 секунды</item>
+        <item>5 секунд</item>
+        <item>6 секунд</item>
+        <item>7 секунд</item>
+        <item>8 секунд</item>
+        <item>9 секунд</item>
+        <item>10 секунд</item>
+        <item>11 секунд</item>
+        <item>12 секунд</item>
+        <item>13 секунд</item>
+        <item>14 секунд</item>
+        <item>15 секунд</item>
+        <item>16 секунд</item>
+        <item>17 секунд</item>
+        <item>18 секунд</item>
+        <item>19 секунд</item>
+        <item>20 секунд</item>
+        <item>21 секунда</item>
+        <item>22 секунды</item>
+        <item>23 секунды</item>
+        <item>24 секунды</item>
+        <item>25 секунд</item>
+        <item>26 секунд</item>
+        <item>27 секунд</item>
+        <item>28 секунд</item>
+        <item>29 секунд</item>
+        <item>30 секунд</item>
+        <item>До закрытия</item>
+    </string-array>
+</resources>

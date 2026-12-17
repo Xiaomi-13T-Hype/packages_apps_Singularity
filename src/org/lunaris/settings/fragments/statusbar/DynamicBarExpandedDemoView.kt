@@ -138,7 +138,7 @@ class DynamicBarExpandedDemoView @JvmOverloads constructor(
         textPaint.color = Color.parseColor("#8E8E93")
         textPaint.textSize = dpToPx(10f)
         textPaint.typeface = Typeface.DEFAULT
-        canvas.drawText("Timer", textX, headerCy - dpToPx(10f), textPaint)
+        canvas.drawText("Таймер", textX, headerCy - dpToPx(10f), textPaint)
 
         // Time text
         val mins = (timerProgress * 25).toInt()
@@ -164,9 +164,9 @@ class DynamicBarExpandedDemoView @JvmOverloads constructor(
         textPaint.color = COLOR_BLUE
         textPaint.textSize = dpToPx(9f)
         textPaint.typeface = Typeface.create("sans-serif-medium", Typeface.NORMAL)
-        val runningW = textPaint.measureText("Running")
+        val runningW = textPaint.measureText("Идёт")
         val textY = chipTop2 + chipH2 / 2f - (textPaint.descent() + textPaint.ascent()) / 2f
-        canvas.drawText("Running", chipLeft2 + (chipW2 - runningW) / 2f, textY, textPaint)
+        canvas.drawText("Идёт", chipLeft2 + (chipW2 - runningW) / 2f, textY, textPaint)
 
         // Action buttons
         val btnY = cardTop + headerPad + headerH + dpToPx(10f)
@@ -185,9 +185,9 @@ class DynamicBarExpandedDemoView @JvmOverloads constructor(
         textPaint.color = onPrimaryColor
         textPaint.textSize = dpToPx(10f)
         textPaint.typeface = Typeface.create("sans-serif-medium", Typeface.NORMAL)
-        val btn1W = textPaint.measureText("+1 min")
+        val btn1W = textPaint.measureText("+1 мин")
         val btn1Y = btnY + btnH / 2f - (textPaint.descent() + textPaint.ascent()) / 2f
-        canvas.drawText("+1 min", btnLeft + (btnW - btn1W) / 2f, btn1Y, textPaint)
+        canvas.drawText("+1 мин", btnLeft + (btnW - btn1W) / 2f, btn1Y, textPaint)
 
         // Button 2: Cancel
         val btn2Left = btnLeft + btnW + btnGap
@@ -196,8 +196,8 @@ class DynamicBarExpandedDemoView @JvmOverloads constructor(
         chipPath.addRoundRect(chipRect, btnH / 2f, btnH / 2f, Path.Direction.CW)
         canvas.drawPath(chipPath, cardPaint)
 
-        val btn2W = textPaint.measureText("Cancel")
-        canvas.drawText("Cancel", btn2Left + (btnW - btn2W) / 2f, btn1Y, textPaint)
+        val btn2W = textPaint.measureText("Отмена")
+        canvas.drawText("Отмена", btn2Left + (btnW - btn2W) / 2f, btn1Y, textPaint)
     }
 
     private fun resolveThemeColor(attr: Int, fallback: Int): Int {
