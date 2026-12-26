@@ -416,4 +416,8 @@
     <string name="lunaris_bar_custom_radius_description">Применяется к компактному чипу и скруглённому или суперэллиптическому фону раскрытых карточек. Малый мини-чип остаётся круглым.</string>
     <string name="lunaris_bar_expanded_mode_description">Перемещает раскрытую карточку под строку состояния, сохраняя размер компактного чипа.</string>
     <string name="lunaris_bar_expanded_shape_description">Меняет форму фона раскрытой карточки, включая карточку с текстом песни.</string>
+    <string name="lunaris_bar_hide_notification_content_on_lockscreen">Скрывать содержимое уведомлений на экране блокировки</string>
+    <string name="lunaris_bar_hide_notification_content_on_lockscreen_summary">Показывать только значок приложения и число уведомлений, когда экран заблокирован.</string>
+    <string name="lunaris_bar_stacked_compact">Компактный режим стопки</string>
+    <string name="lunaris_bar_stacked_compact_description">Показывать активные раскрытые карточки компактной вертикальной стопкой вместо одной большой карточки.</string>
 </resources>
